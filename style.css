@@ -140,6 +140,15 @@ hr{
   margin: 0;
 }
 
+.project {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+.project:hover {
+  text-decoration: underline;
+}
+
 .btn-contact{
     color: #0e2a3b;
     background-color: #f2a541;
